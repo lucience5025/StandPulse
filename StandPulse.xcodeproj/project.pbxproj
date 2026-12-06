@@ -1,0 +1,972 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		9C19806BF383493A048601BA /* WatchConnectivityManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7FA6CA212F75E64A188915C8; };
+		6A491A285078272E5E2464B6 /* ActiveHoursSchedule.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB695AE0C4F8AB0ED067A19F; };
+		80ADAE4568FE8A9C481F1A73 /* StandDetectionClassifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4962EA956D683ABC66212691; };
+		EE85EB01FBE684925E34BF7D /* StandPulseEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 593AD9AFDADB95A87233D18C; };
+		AB99A83E2B70467B98ABA3F6 /* StreakCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E560E6C7765F98F7B5CFDBD; };
+		FC130401DAD480BB9C04F4DA /* AlertMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D0FFD19ED50DF9D5E5E6ED6; };
+		D52D920B5DC5DCABA2C2A1DE /* DetectionSensitivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C0B828A17274CC7402C101C; };
+		9DD6C5B883B59595FBA671AE /* StandPulseSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAEA6E826FDAC7F9BA040011; };
+		66C5013C8A27C3B65E28C06A /* StandSessionRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1C5063230A0D1AB59A679A0; };
+		E2991F73D645154C21E256E9 /* SyncPayload.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DB209078025FCBE3DA1F740; };
+		E0DF35127A4A7B4936008628 /* TimerPhase.swift in Sources */ = {isa = PBXBuildFile; fileRef = A378CC5769461392C13E6015; };
+		6212F5D2EE188D0DA679FCE4 /* SharedStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A2C8C6525DFA27D82987961; };
+		53BE2DA4E796FFB81CF39F31 /* StandPulseTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5C253EADA727E1AC12CFE83; };
+		DB8CF568D504EFFC4C77C592 /* StandPulseiOSApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD494DF540EB2BF0BCB7D001; };
+		5D513EDDB779F09962A5A2B9 /* StandPulseiOSController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF2EA989505017DDE9CE9199; };
+		04162CBDAF741C3DAD41C9A9 /* iOSAlertService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D48FABE2C20C849B36D1E659; };
+		2D0FDA5BA7F65733D88BB2F9 /* iOSDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE3F0936FF979BB0B5673344; };
+		B7C7E4DA3000051B5D20ADBE /* iOSHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB02070A01F2D36345C3672F; };
+		FB1B5D795C7D3BB3F15AF715 /* iOSRootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F1973F2373890D2B94BEF66; };
+		FC7C2D7272D17A2DA6701ADE /* iOSSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 007095A229AE3A1CF42AB57C; };
+		771668F2A7B28DA585718669 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 68A756F2911899E441CA6251; };
+		1A07DDFD92AC7F9CA2F4C14F /* stand_complete.wav in Resources */ = {isa = PBXBuildFile; fileRef = C4B3E1C5023C85A8605A4A2B; };
+		3C73D3067D0BCE18324F8615 /* stand_reminder.wav in Resources */ = {isa = PBXBuildFile; fileRef = 0067A11C052384BB2F6C1C6C; };
+		43A05C18413F372A08D12DF3 /* StandPulseWatchApp.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = C8D1B9CD5F5630EF4A12D8DC; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		B4A2162CA23202E484E4A26F /* WatchConnectivityManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7FA6CA212F75E64A188915C8; };
+		1853CB9CCED47E69D4375EE5 /* ActiveHoursSchedule.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB695AE0C4F8AB0ED067A19F; };
+		05D658BF1A49243A6A5C97ED /* StandDetectionClassifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4962EA956D683ABC66212691; };
+		284A6319B2FD7517EDD3B1DB /* StandPulseEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 593AD9AFDADB95A87233D18C; };
+		BC244968A3B03F4C892E289A /* StreakCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E560E6C7765F98F7B5CFDBD; };
+		5F9BFD564AD3858176D3DF5B /* AlertMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D0FFD19ED50DF9D5E5E6ED6; };
+		98DB9A8766149900D1661CA3 /* DetectionSensitivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C0B828A17274CC7402C101C; };
+		88AC1A5F950D6230E67543EC /* StandPulseSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAEA6E826FDAC7F9BA040011; };
+		50971B244975C5214F0E1B0D /* StandSessionRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1C5063230A0D1AB59A679A0; };
+		183F415D68BB3E5BAD2E4461 /* SyncPayload.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DB209078025FCBE3DA1F740; };
+		9EA882E1ED108BDD4F63D4D2 /* TimerPhase.swift in Sources */ = {isa = PBXBuildFile; fileRef = A378CC5769461392C13E6015; };
+		30F127A96D09B22C3BD6B8B2 /* SharedStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A2C8C6525DFA27D82987961; };
+		BBF5DABD5AD23286C1D0295C /* StandPulseTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5C253EADA727E1AC12CFE83; };
+		13813D5B34032CCD4A3E3DA8 /* StandPulseWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC12AF8F262E504B1D0BD1E2; };
+		EA1783B22430AE0B911F03FC /* StandPulseWatchAppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD760D3FBBBFD30CEB9D2C07; };
+		A73337DCBD2AEAE137E87EF6 /* StandPulseWatchController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302CF48FE27D08D1E33FD32F; };
+		18A9D42FAFE1315724DF08FD /* CoreMotionStandDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D3B58495757BC1AD8A52DD3; };
+		4814663E1F3DCD85236F0106 /* WatchAlertService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3A46DAD08F64C4DDB2F3640; };
+		CEDFCDB59CC29243525BE5B7 /* WatchNotificationScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57D7E65D9CFC5CF0CBC059B0; };
+		5B58ADD37232EC5C4141DA45 /* ReminderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF6E58BC9511F75FFFF5C981; };
+		5D4A6DD2836285E8E4079DEB /* SittingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 868FBAB764A201594935D6C9; };
+		6923B81C3358C5370EBF16F6 /* SnoozeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAAC82B4870FEA1D38E4E8CA; };
+		C317A5E7FFA5EC6AC5D0F22F /* StandingCompleteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66395A926EDA7F1ACC827A5E; };
+		7209F87CC667FE2BBF301427 /* StandingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3B57A7909001C0317F5B9A8; };
+		753855070880E84BBEC8FA61 /* WatchProgressView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B4FBCD793A6C8A77CAFC6F4; };
+		CED79B11648D94BE6E73FDC2 /* WatchRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90D6CCF9E8A02D1F432EAFBC; };
+		988E6021910B9489A60BE7F0 /* WatchSettingsDetailViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75595ADFC7CA08F2B1EE7C79; };
+		9449A347C4E6E5CAE859B643 /* WatchSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1D48A9191CD1E8A834A5328; };
+		F36F47B1968B3CE28ADFF206 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3AB868ADECF64EEFFA039EE7; };
+		227B3F9A59D9AB5FD04217AC /* stand_complete.wav in Resources */ = {isa = PBXBuildFile; fileRef = 309DC8E000596860A31E2044; };
+		20A869EB253D8C58080E08BB /* stand_reminder.wav in Resources */ = {isa = PBXBuildFile; fileRef = A18F77F8CA4264D53F42B77C; };
+		4C129BD3860EB567462D0E99 /* StandPulseWatchWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 2CE4E96DE3F5216D2EC51CB0; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		39A613923C02C17D709B21F8 /* WatchConnectivityManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7FA6CA212F75E64A188915C8; };
+		0F160108FCAB3EC307499887 /* ActiveHoursSchedule.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB695AE0C4F8AB0ED067A19F; };
+		C315CCF898359F6DF7A33979 /* StandDetectionClassifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4962EA956D683ABC66212691; };
+		746C5E164BE0EE0005F902DB /* StandPulseEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 593AD9AFDADB95A87233D18C; };
+		77D97620775CFE0DA0670384 /* StreakCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E560E6C7765F98F7B5CFDBD; };
+		E6E20488EFB36D6601264F5A /* AlertMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D0FFD19ED50DF9D5E5E6ED6; };
+		CEBF17F8D7491ED5314E19A7 /* DetectionSensitivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C0B828A17274CC7402C101C; };
+		DE51EAAFCEFF162226A5DD5A /* StandPulseSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAEA6E826FDAC7F9BA040011; };
+		884CBE005A35DE9688B90B67 /* StandSessionRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1C5063230A0D1AB59A679A0; };
+		A638274AC89A52CE0B94125E /* SyncPayload.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DB209078025FCBE3DA1F740; };
+		8A99C5C9C4C8AC51367B6974 /* TimerPhase.swift in Sources */ = {isa = PBXBuildFile; fileRef = A378CC5769461392C13E6015; };
+		B57EF45C59984C7EFB0D5DC7 /* SharedStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A2C8C6525DFA27D82987961; };
+		8FB5C1858DDD7EBB8D13B1D9 /* StandPulseTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5C253EADA727E1AC12CFE83; };
+		79AFCDAFFA5FAF928FC96D9A /* StandPulseTimelineProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FD575211021CC03DCE996B1; };
+		23E64F1EA4E04E631C944966 /* StandPulseWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE4A8E4C702D15EB8DF34AEB; };
+		7EA4588B4D7E8152C79ABB26 /* StandPulseWidgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA89DEC20DFB9785458D7A90; };
+		55CD90B898055AE46B88C961 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6947EDC4A47E2A75A15B5990; };
+		9517D1133E8388917D452815 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E1E09C2BD662F356B2B94654; };
+		CB3F824E7CF7CD78D2621B9A /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F7313C7C3CA39347FB709E50; };
+		D182551E521BFA294D2EDC0F /* ActiveHoursScheduleTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 735DA8CD09D39E6DFB583EEA; };
+		AF627236FF3692BC4F4221C0 /* StandDetectionClassifierTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDA5E71D178E796785236975; };
+		DCCA1C9701370A0304210F77 /* StandPulseEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED56536CD8FC541E961BC5FA; };
+		D84797E2C766EE063ADC8EDD /* StreakCalculatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A31E670D2156B7714BFC82D; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		4EAAE5F8EA97828012091C5B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 28D6DE75A70968C8DA7ABA69 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7F273BA92695DABD1AC3A0D3;
+			remoteInfo = StandPulseWatchApp;
+		};
+		C1276D011DFC373C759254D8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 28D6DE75A70968C8DA7ABA69 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 37F9FDE309A2DC1C71FF9B69;
+			remoteInfo = StandPulseWatchWidgets;
+		};
+		99776F227581745708289898 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 28D6DE75A70968C8DA7ABA69 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6A528F37F33343A64C824597;
+			remoteInfo = StandPulse;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		503160C67853D9FB2FADF877 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				43A05C18413F372A08D12DF3 /* StandPulseWatchApp.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		70E5085C5F70620DD9B72014 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				4C129BD3860EB567462D0E99 /* StandPulseWatchWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		AB695AE0C4F8AB0ED067A19F /* ActiveHoursSchedule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActiveHoursSchedule.swift; sourceTree = "<group>"; };
+		735DA8CD09D39E6DFB583EEA /* ActiveHoursScheduleTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActiveHoursScheduleTests.swift; sourceTree = "<group>"; };
+		8D0FFD19ED50DF9D5E5E6ED6 /* AlertMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertMode.swift; sourceTree = "<group>"; };
+		68A756F2911899E441CA6251 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		3AB868ADECF64EEFFA039EE7 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		6947EDC4A47E2A75A15B5990 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1D3B58495757BC1AD8A52DD3 /* CoreMotionStandDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreMotionStandDetector.swift; sourceTree = "<group>"; };
+		4C0B828A17274CC7402C101C /* DetectionSensitivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetectionSensitivity.swift; sourceTree = "<group>"; };
+		0A9AC85A354A01591574D768 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		CE3ABBB9E925A32BD2C1046F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		9B84976692828DD2F0D3A335 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		D48FABE2C20C849B36D1E659 /* iOSAlertService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iOSAlertService.swift; sourceTree = "<group>"; };
+		EE3F0936FF979BB0B5673344 /* iOSDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iOSDashboardView.swift; sourceTree = "<group>"; };
+		CB02070A01F2D36345C3672F /* iOSHistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iOSHistoryView.swift; sourceTree = "<group>"; };
+		6F1973F2373890D2B94BEF66 /* iOSRootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iOSRootTabView.swift; sourceTree = "<group>"; };
+		007095A229AE3A1CF42AB57C /* iOSSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iOSSettingsView.swift; sourceTree = "<group>"; };
+		BF6E58BC9511F75FFFF5C981 /* ReminderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderView.swift; sourceTree = "<group>"; };
+		4A2C8C6525DFA27D82987961 /* SharedStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedStore.swift; sourceTree = "<group>"; };
+		868FBAB764A201594935D6C9 /* SittingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SittingView.swift; sourceTree = "<group>"; };
+		BAAC82B4870FEA1D38E4E8CA /* SnoozeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnoozeView.swift; sourceTree = "<group>"; };
+		C4B3E1C5023C85A8605A4A2B /* stand_complete.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = stand_complete.wav; sourceTree = "<group>"; };
+		309DC8E000596860A31E2044 /* stand_complete.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = stand_complete.wav; sourceTree = "<group>"; };
+		0067A11C052384BB2F6C1C6C /* stand_reminder.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = stand_reminder.wav; sourceTree = "<group>"; };
+		A18F77F8CA4264D53F42B77C /* stand_reminder.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = stand_reminder.wav; sourceTree = "<group>"; };
+		4962EA956D683ABC66212691 /* StandDetectionClassifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StandDetectionClassifier.swift; sourceTree = "<group>"; };
+		FDA5E71D178E796785236975 /* StandDetectionClassifierTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StandDetectionClassifierTests.swift; sourceTree = "<group>"; };
+		66395A926EDA7F1ACC827A5E /* StandingCompleteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StandingCompleteView.swift; sourceTree = "<group>"; };
+		A3B57A7909001C0317F5B9A8 /* StandingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StandingView.swift; sourceTree = "<group>"; };
+		76B077EEB8C8E53CAF3564BD /* StandPulse.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StandPulse.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		593AD9AFDADB95A87233D18C /* StandPulseEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StandPulseEngine.swift; sourceTree = "<group>"; };
+		ED56536CD8FC541E961BC5FA /* StandPulseEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StandPulseEngineTests.swift; sourceTree = "<group>"; };
+		14E3BF1315C5CF43A2C01FF8 /* StandPulseiOS.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = StandPulseiOS.entitlements; sourceTree = "<group>"; };
+		FD494DF540EB2BF0BCB7D001 /* StandPulseiOSApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StandPulseiOSApp.swift; sourceTree = "<group>"; };
+		BF2EA989505017DDE9CE9199 /* StandPulseiOSController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StandPulseiOSController.swift; sourceTree = "<group>"; };
+		BAEA6E826FDAC7F9BA040011 /* StandPulseSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StandPulseSettings.swift; sourceTree = "<group>"; };
+		77DA52C93499DD9CC157D468 /* StandPulseTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = StandPulseTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E5C253EADA727E1AC12CFE83 /* StandPulseTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StandPulseTheme.swift; sourceTree = "<group>"; };
+		6FD575211021CC03DCE996B1 /* StandPulseTimelineProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StandPulseTimelineProvider.swift; sourceTree = "<group>"; };
+		FA0AE790F0DEF1439B5D939C /* StandPulseWatch.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = StandPulseWatch.entitlements; sourceTree = "<group>"; };
+		C8D1B9CD5F5630EF4A12D8DC /* StandPulseWatchApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StandPulseWatchApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DC12AF8F262E504B1D0BD1E2 /* StandPulseWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StandPulseWatchApp.swift; sourceTree = "<group>"; };
+		FD760D3FBBBFD30CEB9D2C07 /* StandPulseWatchAppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StandPulseWatchAppDelegate.swift; sourceTree = "<group>"; };
+		302CF48FE27D08D1E33FD32F /* StandPulseWatchController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StandPulseWatchController.swift; sourceTree = "<group>"; };
+		2CE4E96DE3F5216D2EC51CB0 /* StandPulseWatchWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = StandPulseWatchWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		C81D6009B442D7B9912F7541 /* StandPulseWatchWidgets.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = StandPulseWatchWidgets.entitlements; sourceTree = "<group>"; };
+		DE4A8E4C702D15EB8DF34AEB /* StandPulseWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StandPulseWidgetBundle.swift; sourceTree = "<group>"; };
+		AA89DEC20DFB9785458D7A90 /* StandPulseWidgets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StandPulseWidgets.swift; sourceTree = "<group>"; };
+		B1C5063230A0D1AB59A679A0 /* StandSessionRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StandSessionRecord.swift; sourceTree = "<group>"; };
+		0E560E6C7765F98F7B5CFDBD /* StreakCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreakCalculator.swift; sourceTree = "<group>"; };
+		5A31E670D2156B7714BFC82D /* StreakCalculatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreakCalculatorTests.swift; sourceTree = "<group>"; };
+		7DB209078025FCBE3DA1F740 /* SyncPayload.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyncPayload.swift; sourceTree = "<group>"; };
+		F7313C7C3CA39347FB709E50 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = "System/Library/Frameworks/SwiftUI.framework"; sourceTree = SDKROOT; };
+		E1E09C2BD662F356B2B94654 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = "System/Library/Frameworks/WidgetKit.framework"; sourceTree = SDKROOT; };
+		A378CC5769461392C13E6015 /* TimerPhase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerPhase.swift; sourceTree = "<group>"; };
+		C3A46DAD08F64C4DDB2F3640 /* WatchAlertService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchAlertService.swift; sourceTree = "<group>"; };
+		7FA6CA212F75E64A188915C8 /* WatchConnectivityManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchConnectivityManager.swift; sourceTree = "<group>"; };
+		57D7E65D9CFC5CF0CBC059B0 /* WatchNotificationScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchNotificationScheduler.swift; sourceTree = "<group>"; };
+		7B4FBCD793A6C8A77CAFC6F4 /* WatchProgressView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchProgressView.swift; sourceTree = "<group>"; };
+		90D6CCF9E8A02D1F432EAFBC /* WatchRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchRootView.swift; sourceTree = "<group>"; };
+		75595ADFC7CA08F2B1EE7C79 /* WatchSettingsDetailViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchSettingsDetailViews.swift; sourceTree = "<group>"; };
+		E1D48A9191CD1E8A834A5328 /* WatchSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchSettingsView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		44ACF9DFB625A003DC4E1A47 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		18FC9176B1DAA92AD46B339E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		18FB463A289AB3CD48AA539D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9517D1133E8388917D452815,
+				CB3F824E7CF7CD78D2621B9A,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A09E0705ED45A44EE8FC6072 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2EAF0741831768DF3C59B73D /* Connectivity */ = {
+			isa = PBXGroup;
+			children = (
+				7FA6CA212F75E64A188915C8 /* WatchConnectivityManager.swift */,
+			);
+			path = Connectivity;
+			sourceTree = "<group>";
+		};
+		9164770D46A50C6DD60368DB /* Engine */ = {
+			isa = PBXGroup;
+			children = (
+				AB695AE0C4F8AB0ED067A19F /* ActiveHoursSchedule.swift */,
+				4962EA956D683ABC66212691 /* StandDetectionClassifier.swift */,
+				593AD9AFDADB95A87233D18C /* StandPulseEngine.swift */,
+				0E560E6C7765F98F7B5CFDBD /* StreakCalculator.swift */,
+			);
+			path = Engine;
+			sourceTree = "<group>";
+		};
+		8D2B5F8DBA7BD59AD4ECAD99 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				8D0FFD19ED50DF9D5E5E6ED6 /* AlertMode.swift */,
+				4C0B828A17274CC7402C101C /* DetectionSensitivity.swift */,
+				BAEA6E826FDAC7F9BA040011 /* StandPulseSettings.swift */,
+				B1C5063230A0D1AB59A679A0 /* StandSessionRecord.swift */,
+				7DB209078025FCBE3DA1F740 /* SyncPayload.swift */,
+				A378CC5769461392C13E6015 /* TimerPhase.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		B3AF0BF3995FB1BF184C00D9 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				4A2C8C6525DFA27D82987961 /* SharedStore.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		08A17B73CF647F33BAD72563 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				E5C253EADA727E1AC12CFE83 /* StandPulseTheme.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		44C7E229889FE9D1BB841A79 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				2EAF0741831768DF3C59B73D /* Connectivity */,
+				9164770D46A50C6DD60368DB /* Engine */,
+				8D2B5F8DBA7BD59AD4ECAD99 /* Models */,
+				B3AF0BF3995FB1BF184C00D9 /* Persistence */,
+				08A17B73CF647F33BAD72563 /* Theme */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		BEA465214F162B68D1A094D2 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				FD494DF540EB2BF0BCB7D001 /* StandPulseiOSApp.swift */,
+				BF2EA989505017DDE9CE9199 /* StandPulseiOSController.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		CC123ABE5D271BF20F0D510E /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				C4B3E1C5023C85A8605A4A2B /* stand_complete.wav */,
+				0067A11C052384BB2F6C1C6C /* stand_reminder.wav */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		B8517DD1ED5AE8FDF9FC7483 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				D48FABE2C20C849B36D1E659 /* iOSAlertService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A4AEF7D6DC5E02208A789BF6 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				EE3F0936FF979BB0B5673344 /* iOSDashboardView.swift */,
+				CB02070A01F2D36345C3672F /* iOSHistoryView.swift */,
+				6F1973F2373890D2B94BEF66 /* iOSRootTabView.swift */,
+				007095A229AE3A1CF42AB57C /* iOSSettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		D5E6D0135C1A7E1F10CF63ED /* StandPulseiOS */ = {
+			isa = PBXGroup;
+			children = (
+				BEA465214F162B68D1A094D2 /* App */,
+				CC123ABE5D271BF20F0D510E /* Resources */,
+				B8517DD1ED5AE8FDF9FC7483 /* Services */,
+				A4AEF7D6DC5E02208A789BF6 /* Views */,
+				68A756F2911899E441CA6251 /* Assets.xcassets */,
+				0A9AC85A354A01591574D768 /* Info.plist */,
+				14E3BF1315C5CF43A2C01FF8 /* StandPulseiOS.entitlements */,
+			);
+			path = StandPulseiOS;
+			sourceTree = "<group>";
+		};
+		A074DC17F9C700387716D260 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				DC12AF8F262E504B1D0BD1E2 /* StandPulseWatchApp.swift */,
+				FD760D3FBBBFD30CEB9D2C07 /* StandPulseWatchAppDelegate.swift */,
+				302CF48FE27D08D1E33FD32F /* StandPulseWatchController.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		7BED296D1A5DAF61A4EDC2CA /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				309DC8E000596860A31E2044 /* stand_complete.wav */,
+				A18F77F8CA4264D53F42B77C /* stand_reminder.wav */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		4E5956DF9CDCC3FEC4F66D2C /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				1D3B58495757BC1AD8A52DD3 /* CoreMotionStandDetector.swift */,
+				C3A46DAD08F64C4DDB2F3640 /* WatchAlertService.swift */,
+				57D7E65D9CFC5CF0CBC059B0 /* WatchNotificationScheduler.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		3D75E85CF71A9E9B119509C1 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				BF6E58BC9511F75FFFF5C981 /* ReminderView.swift */,
+				868FBAB764A201594935D6C9 /* SittingView.swift */,
+				BAAC82B4870FEA1D38E4E8CA /* SnoozeView.swift */,
+				66395A926EDA7F1ACC827A5E /* StandingCompleteView.swift */,
+				A3B57A7909001C0317F5B9A8 /* StandingView.swift */,
+				7B4FBCD793A6C8A77CAFC6F4 /* WatchProgressView.swift */,
+				90D6CCF9E8A02D1F432EAFBC /* WatchRootView.swift */,
+				75595ADFC7CA08F2B1EE7C79 /* WatchSettingsDetailViews.swift */,
+				E1D48A9191CD1E8A834A5328 /* WatchSettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		DC682754B3BC5BD4F18816A0 /* StandPulseWatch */ = {
+			isa = PBXGroup;
+			children = (
+				A074DC17F9C700387716D260 /* App */,
+				7BED296D1A5DAF61A4EDC2CA /* Resources */,
+				4E5956DF9CDCC3FEC4F66D2C /* Services */,
+				3D75E85CF71A9E9B119509C1 /* Views */,
+				3AB868ADECF64EEFFA039EE7 /* Assets.xcassets */,
+				CE3ABBB9E925A32BD2C1046F /* Info.plist */,
+				FA0AE790F0DEF1439B5D939C /* StandPulseWatch.entitlements */,
+			);
+			path = StandPulseWatch;
+			sourceTree = "<group>";
+		};
+		E4F34AB606F9F9EFA6A0BC9E /* StandPulseWatchWidgets */ = {
+			isa = PBXGroup;
+			children = (
+				6947EDC4A47E2A75A15B5990 /* Assets.xcassets */,
+				9B84976692828DD2F0D3A335 /* Info.plist */,
+				6FD575211021CC03DCE996B1 /* StandPulseTimelineProvider.swift */,
+				C81D6009B442D7B9912F7541 /* StandPulseWatchWidgets.entitlements */,
+				DE4A8E4C702D15EB8DF34AEB /* StandPulseWidgetBundle.swift */,
+				AA89DEC20DFB9785458D7A90 /* StandPulseWidgets.swift */,
+			);
+			path = StandPulseWatchWidgets;
+			sourceTree = "<group>";
+		};
+		6473ED430A23C075BFA748E0 /* StandPulseTests */ = {
+			isa = PBXGroup;
+			children = (
+				735DA8CD09D39E6DFB583EEA /* ActiveHoursScheduleTests.swift */,
+				FDA5E71D178E796785236975 /* StandDetectionClassifierTests.swift */,
+				ED56536CD8FC541E961BC5FA /* StandPulseEngineTests.swift */,
+				5A31E670D2156B7714BFC82D /* StreakCalculatorTests.swift */,
+			);
+			path = StandPulseTests;
+			sourceTree = "<group>";
+		};
+		5151B46607EBC8890D8DFCC2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				76B077EEB8C8E53CAF3564BD /* StandPulse.app */,
+				C8D1B9CD5F5630EF4A12D8DC /* StandPulseWatchApp.app */,
+				2CE4E96DE3F5216D2EC51CB0 /* StandPulseWatchWidgets.appex */,
+				77DA52C93499DD9CC157D468 /* StandPulseTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2D17C89EB2C5B87E8B0EC3B6 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				E1E09C2BD662F356B2B94654 /* WidgetKit.framework */,
+				F7313C7C3CA39347FB709E50 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		6ADB5AC461A719DCCB8ADA4E /* MainGroup */ = {
+			isa = PBXGroup;
+			children = (
+				44C7E229889FE9D1BB841A79 /* Shared */,
+				D5E6D0135C1A7E1F10CF63ED /* StandPulseiOS */,
+				DC682754B3BC5BD4F18816A0 /* StandPulseWatch */,
+				E4F34AB606F9F9EFA6A0BC9E /* StandPulseWatchWidgets */,
+				6473ED430A23C075BFA748E0 /* StandPulseTests */,
+				2D17C89EB2C5B87E8B0EC3B6 /* Frameworks */,
+				5151B46607EBC8890D8DFCC2 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6A528F37F33343A64C824597 /* StandPulse */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B836AC372A5BA1DD8C5D8567;
+			buildPhases = (
+				B3E1112BAEEA38E136538BC8,
+				44ACF9DFB625A003DC4E1A47,
+				04AE0E09F1BD0638CB3C715C,
+				503160C67853D9FB2FADF877,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5F4C69F0B553D574BE2BC5C0,
+			);
+			name = StandPulse;
+			productName = StandPulse;
+			productReference = 76B077EEB8C8E53CAF3564BD;
+			productType = "com.apple.product-type.application";
+		};
+		7F273BA92695DABD1AC3A0D3 /* StandPulseWatchApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9F396C56A88434A7C915D4D9;
+			buildPhases = (
+				5B84203362EB7EF97B7A2383,
+				18FC9176B1DAA92AD46B339E,
+				9C4F86402D2E6C6F8D6E08AF,
+				70E5085C5F70620DD9B72014,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				485784D3BBE0A3E88EE2602D,
+			);
+			name = StandPulseWatchApp;
+			productName = StandPulseWatchApp;
+			productReference = C8D1B9CD5F5630EF4A12D8DC;
+			productType = "com.apple.product-type.application";
+		};
+		37F9FDE309A2DC1C71FF9B69 /* StandPulseWatchWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4986CADA48393CB7B76DAFE1;
+			buildPhases = (
+				DF13C5C0A8C5F7B6B400D92E,
+				18FB463A289AB3CD48AA539D,
+				46B0B0DCEFB6D1B4D49CCFB0,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = StandPulseWatchWidgets;
+			productName = StandPulseWatchWidgets;
+			productReference = 2CE4E96DE3F5216D2EC51CB0;
+			productType = "com.apple.product-type.app-extension";
+		};
+		0567FF986C52BF80445CB110 /* StandPulseTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D5017A76EE177D2A83D0D6F2;
+			buildPhases = (
+				9848FADFAE16A1C2CC7E2995,
+				A09E0705ED45A44EE8FC6072,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AF6D6A301FD2AF92A9BEC41E,
+			);
+			name = StandPulseTests;
+			productName = StandPulseTests;
+			productReference = 77DA52C93499DD9CC157D468;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		28D6DE75A70968C8DA7ABA69 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					0567FF986C52BF80445CB110 = {
+						TestTargetID = 6A528F37F33343A64C824597;
+					};
+				};
+			};
+			buildConfigurationList = 3D29D9F3A882C4202964FB56;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 6ADB5AC461A719DCCB8ADA4E;
+			productRefGroup = 5151B46607EBC8890D8DFCC2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6A528F37F33343A64C824597 /* StandPulse */,
+				7F273BA92695DABD1AC3A0D3 /* StandPulseWatchApp */,
+				37F9FDE309A2DC1C71FF9B69 /* StandPulseWatchWidgets */,
+				0567FF986C52BF80445CB110 /* StandPulseTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		04AE0E09F1BD0638CB3C715C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				771668F2A7B28DA585718669,
+				1A07DDFD92AC7F9CA2F4C14F,
+				3C73D3067D0BCE18324F8615,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9C4F86402D2E6C6F8D6E08AF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F36F47B1968B3CE28ADFF206,
+				227B3F9A59D9AB5FD04217AC,
+				20A869EB253D8C58080E08BB,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46B0B0DCEFB6D1B4D49CCFB0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				55CD90B898055AE46B88C961,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B3E1112BAEEA38E136538BC8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9C19806BF383493A048601BA,
+				6A491A285078272E5E2464B6,
+				80ADAE4568FE8A9C481F1A73,
+				EE85EB01FBE684925E34BF7D,
+				AB99A83E2B70467B98ABA3F6,
+				FC130401DAD480BB9C04F4DA,
+				D52D920B5DC5DCABA2C2A1DE,
+				9DD6C5B883B59595FBA671AE,
+				66C5013C8A27C3B65E28C06A,
+				E2991F73D645154C21E256E9,
+				E0DF35127A4A7B4936008628,
+				6212F5D2EE188D0DA679FCE4,
+				53BE2DA4E796FFB81CF39F31,
+				DB8CF568D504EFFC4C77C592,
+				5D513EDDB779F09962A5A2B9,
+				04162CBDAF741C3DAD41C9A9,
+				2D0FDA5BA7F65733D88BB2F9,
+				B7C7E4DA3000051B5D20ADBE,
+				FB1B5D795C7D3BB3F15AF715,
+				FC7C2D7272D17A2DA6701ADE,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5B84203362EB7EF97B7A2383 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B4A2162CA23202E484E4A26F,
+				1853CB9CCED47E69D4375EE5,
+				05D658BF1A49243A6A5C97ED,
+				284A6319B2FD7517EDD3B1DB,
+				BC244968A3B03F4C892E289A,
+				5F9BFD564AD3858176D3DF5B,
+				98DB9A8766149900D1661CA3,
+				88AC1A5F950D6230E67543EC,
+				50971B244975C5214F0E1B0D,
+				183F415D68BB3E5BAD2E4461,
+				9EA882E1ED108BDD4F63D4D2,
+				30F127A96D09B22C3BD6B8B2,
+				BBF5DABD5AD23286C1D0295C,
+				13813D5B34032CCD4A3E3DA8,
+				EA1783B22430AE0B911F03FC,
+				A73337DCBD2AEAE137E87EF6,
+				18A9D42FAFE1315724DF08FD,
+				4814663E1F3DCD85236F0106,
+				CEDFCDB59CC29243525BE5B7,
+				5B58ADD37232EC5C4141DA45,
+				5D4A6DD2836285E8E4079DEB,
+				6923B81C3358C5370EBF16F6,
+				C317A5E7FFA5EC6AC5D0F22F,
+				7209F87CC667FE2BBF301427,
+				753855070880E84BBEC8FA61,
+				CED79B11648D94BE6E73FDC2,
+				988E6021910B9489A60BE7F0,
+				9449A347C4E6E5CAE859B643,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DF13C5C0A8C5F7B6B400D92E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				39A613923C02C17D709B21F8,
+				0F160108FCAB3EC307499887,
+				C315CCF898359F6DF7A33979,
+				746C5E164BE0EE0005F902DB,
+				77D97620775CFE0DA0670384,
+				E6E20488EFB36D6601264F5A,
+				CEBF17F8D7491ED5314E19A7,
+				DE51EAAFCEFF162226A5DD5A,
+				884CBE005A35DE9688B90B67,
+				A638274AC89A52CE0B94125E,
+				8A99C5C9C4C8AC51367B6974,
+				B57EF45C59984C7EFB0D5DC7,
+				8FB5C1858DDD7EBB8D13B1D9,
+				79AFCDAFFA5FAF928FC96D9A,
+				23E64F1EA4E04E631C944966,
+				7EA4588B4D7E8152C79ABB26,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9848FADFAE16A1C2CC7E2995 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D182551E521BFA294D2EDC0F,
+				AF627236FF3692BC4F4221C0,
+				DCCA1C9701370A0304210F77,
+				D84797E2C766EE063ADC8EDD,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		5F4C69F0B553D574BE2BC5C0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7F273BA92695DABD1AC3A0D3 /* StandPulseWatchApp */;
+			targetProxy = 4EAAE5F8EA97828012091C5B /* PBXContainerItemProxy */;
+		};
+		485784D3BBE0A3E88EE2602D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 37F9FDE309A2DC1C71FF9B69 /* StandPulseWatchWidgets */;
+			targetProxy = C1276D011DFC373C759254D8 /* PBXContainerItemProxy */;
+		};
+		AF6D6A301FD2AF92A9BEC41E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6A528F37F33343A64C824597 /* StandPulse */;
+			targetProxy = 99776F227581745708289898 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		855D4B0C75ECD556474FD8F5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		4E74312DBBD620AE1CB5D771 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		E3F848DEBDF82A561F58B148 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "StandPulseiOS/StandPulseiOS.entitlements";
+				INFOPLIST_FILE = "StandPulseiOS/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.standpulse.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		85AA61B00A8471AC5EA7A3FE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "StandPulseiOS/StandPulseiOS.entitlements";
+				INFOPLIST_FILE = "StandPulseiOS/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.standpulse.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		332F3F05232349B57CFC2C55 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "StandPulseWatch/StandPulseWatch.entitlements";
+				INFOPLIST_FILE = "StandPulseWatch/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.standpulse.app.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		720DA56767A9D33F3CC65284 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "StandPulseWatch/StandPulseWatch.entitlements";
+				INFOPLIST_FILE = "StandPulseWatch/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.standpulse.app.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		899C3198C998C6ADCC9D7A8A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "StandPulseWatchWidgets/StandPulseWatchWidgets.entitlements";
+				INFOPLIST_FILE = "StandPulseWatchWidgets/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.standpulse.app.watchkitapp.widgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		C6164D046B2691127D2EBCB4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "StandPulseWatchWidgets/StandPulseWatchWidgets.entitlements";
+				INFOPLIST_FILE = "StandPulseWatchWidgets/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.standpulse.app.watchkitapp.widgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		D8D233E3C53DABC9F0DA43BF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.standpulse.app.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/StandPulse.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/StandPulse";
+			};
+			name = Debug;
+		};
+		A88BE0424B29D64F85C8EB5F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.standpulse.app.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/StandPulse.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/StandPulse";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3D29D9F3A882C4202964FB56 /* Build configuration list for PBXProject "StandPulse" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				855D4B0C75ECD556474FD8F5 /* Debug */,
+				4E74312DBBD620AE1CB5D771 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B836AC372A5BA1DD8C5D8567 /* Build configuration list for PBXNativeTarget "StandPulse" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E3F848DEBDF82A561F58B148 /* Debug */,
+				85AA61B00A8471AC5EA7A3FE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9F396C56A88434A7C915D4D9 /* Build configuration list for PBXNativeTarget "StandPulseWatchApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				332F3F05232349B57CFC2C55 /* Debug */,
+				720DA56767A9D33F3CC65284 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4986CADA48393CB7B76DAFE1 /* Build configuration list for PBXNativeTarget "StandPulseWatchWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				899C3198C998C6ADCC9D7A8A /* Debug */,
+				C6164D046B2691127D2EBCB4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D5017A76EE177D2A83D0D6F2 /* Build configuration list for PBXNativeTarget "StandPulseTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D8D233E3C53DABC9F0DA43BF /* Debug */,
+				A88BE0424B29D64F85C8EB5F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 28D6DE75A70968C8DA7ABA69 /* Project object */;
+}
